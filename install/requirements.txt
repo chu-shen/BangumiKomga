@@ -1,4 +1,4 @@
-pypinyin==0.55.0
+pypinyin==0.56.0
 Requests==2.34.2
 thefuzz==0.22.1
 zhconv==1.4.3
